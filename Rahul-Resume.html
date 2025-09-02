@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rahul Tiwari — Resume</title>
+  <meta name="description" content="Resume website for Rahul Tiwari — Application Support / System Engineer (5.10 years)." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b0d10;--card:#12161b;--muted:#9aa4af;--text:#e6eef5;--accent:#66e3ff;--chip:#1a2027;--border:#22303b;--shadow:0 10px 30px rgba(0,0,0,.35);--radius:16px}
+    [data-theme="light"]{--bg:#f6f8fb;--card:#fff;--muted:#4b5563;--text:#0b1020;--accent:#0077ff;--chip:#f1f5f9;--border:#e5e7eb;--shadow:0 10px 30px rgba(2,6,23,.08)}
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+    .wrap{max-width:1000px;margin:28px auto;padding:20px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+    .header{display:flex;gap:20px;align-items:center}
+    .profile{width:140px;flex:0 0 140px;text-align:center}
+    .profile img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--border)}
+    .head-info{flex:1}
+    h1{margin:0;font-size:28px;letter-spacing:0.2px}
+    .role{color:var(--muted);margin-top:6px}
+    .contact{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .chip{background:var(--chip);padding:8px 12px;border-radius:999px;border:1px solid var(--border);font-size:14px}
+    .actions{margin-top:12px;display:flex;gap:10px}
+    .btn{padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:var(--chip);cursor:pointer}
+    .btn-primary{background:var(--accent);color:#001018;border:none}
+
+    .layout{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+    section{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px}
+    h2{margin:0 0 10px;font-size:18px}
+    .summary{border-left:6px solid var(--accent);padding:12px;background:linear-gradient(180deg,rgba(255,255,255,.02),transparent);text-align:center}
+
+    .exp{margin-bottom:12px;padding:12px;border-radius:10px;border:1px dashed var(--border);background:linear-gradient(180deg,rgba(255,255,255,.01),transparent)}
+    .exp .title{font-weight:700}
+    .meta{color:var(--muted);font-size:14px}
+    ul{padding-left:18px;margin:8px 0}
+    .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+    .skill{background:var(--chip);padding:8px;border-radius:10px;border:1px solid var(--border);font-size:14px}
+    .edu-item{display:flex;justify-content:space-between;gap:8px;padding:8px;border-radius:8px;border:1px dashed var(--border);margin-bottom:8px}
+    footer{margin-top:18px;color:var(--muted);text-align:center}
+
+    @media (max-width:880px){.layout{grid-template-columns:1fr}.header{flex-direction:column;align-items:center}.profile{order:-1}}
+  </style>
+</head>
+<body data-theme="dark">
+  <div class="wrap">
+    <div class="card header">
+      <div class="profile">
+        <!-- Replace profile.jpg with actual photo file in same folder -->
+        <img src="kya.jpg" alt="Rahul Tiwari">
+        <div style="margin-top:8px;font-weight:700">Open to Opportunities</div>
+      </div>
+      <div class="head-info">
+        <h1>Rahul Tiwari</h1>
+        <div class="role">Application Support / System Engineer — 5.10 years</div>
+        <div class="contact">
+          <div class="chip">Mumbai, India</div>
+          <a class="chip" href="tel:+919646699554">+91-9646699554</a>
+          <a class="chip" href="mailto:tiwarirahul9898@gmail.com">tiwarirahul9898@gmail.com</a>
+          <a class="chip" href="https://linkedin.com/in/rahul-tiwari-a9b706127" target="_blank">linkedin.com/in/rahul-tiwari-a9b706127</a>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" onclick="window.print()">Download / Print PDF</button>
+          <button class="btn" onclick="document.documentElement.setAttribute('data-theme', document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark')">Toggle Theme</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="layout">
+      <main>
+        <section>
+          <h2>Professional Summary</h2>
+          <div class="summary">
+            Application Support / System Engineer with <strong>5.10 years</strong> of experience across banking and aviation domains. Expert in <strong>Linux/Unix</strong>, <strong>SQL</strong>, automation (Shell, Python), scheduling (Control‑M, Autosys, Cron), release & change management, and ITIL processes. Skilled at RCA, incident & problem management, and improving operational stability.
+          </div>
+        </section>
+
+        <section style="margin-top:12px">
+          <h2>Experience</h2>
+
+          <div class="exp">
+            <div class="title">System Engineer — Tata Consultancy Services (TCS)</div>
+            <div class="meta">Nov 2022 – Present · Mumbai · Client: Deutsche Bank</div>
+            <ul>
+              <li>L3 application support for multi‑platform banking applications across APAC ensuring high availability and SLAs.</li>
+              <li>Owned incident resolution, service requests, escalations and coordinated cross‑team fixes for P1/P2 issues.</li>
+              <li>Managed releases, deployments, patches and configuration changes; followed ITIL change/proceedures.</li>
+              <li>Performed RCA for critical incidents; documented runbooks and playbooks, reducing MTTR and KT effort.</li>
+              <li>Collaborated with vendors and stakeholders to ensure zero‑data‑loss go‑lives and timely P1 resolution.</li>
+            </ul>
+          </div>
+
+          <div class="exp">
+            <div class="title">Associate — Cognizant Technology Solutions</div>
+            <div class="meta">Sep 2019 – Nov 2022 · Kolkata · Client: British Airways</div>
+            <ul>
+              <li>Supported crew management and operational applications; automated routine tasks using Shell and Control‑M.</li>
+              <li>Performed DB tuning (Oracle/MySQL) and query optimization to improve performance and reduce batch windows.</li>
+              <li>Led testing for releases and migrations; improved deployment reliability and rollback processes.</li>
+              <li>Implemented monitoring scripts; reduced downtime and improved alerting accuracy.</li>
+              <li>Managed SSL/TLS certificate lifecycle and server integrations.</li>
+            </ul>
+          </div>
+
+          <div class="exp">
+            <div class="title">Trainee / Intern — Other Roles</div>
+            <div class="meta">2018 – 2019</div>
+            <ul>
+              <li>Hands‑on experience with Linux server admin, basic networking, and scripting during internships and initial roles.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section style="margin-top:12px">
+          <h2>Projects & Achievements</h2>
+          <ul>
+            <li>Reduced KT time by 20% by creating comprehensive playbooks and runbooks for critical services.</li>
+            <li>Automated routine batch verification scripts, saving ~4 hours of manual effort per week.</li>
+            <li>Successfully supported multiple zero‑downtime deployments during high‑traffic windows.</li>
+          </ul>
+        </section>
+
+      </main>
+
+      <aside>
+        <section>
+          <h2>Skills</h2>
+          <div class="skills">
+            <div class="skill">Linux / Unix</div>
+            <div class="skill">Shell Scripting</div>
+            <div class="skill">Python (basic)</div>
+            <div class="skill">Oracle / MySQL</div>
+            <div class="skill">Control‑M / Autosys / Cron</div>
+            <div class="skill">WebSphere / Tomcat / WebLogic</div>
+            <div class="skill">SSL/TLS / OpenSSL</div>
+            <div class="skill">ServiceNow / Jira / ITIL</div>
+            <div class="skill">Monitoring (GENEOS)</div>
+            <div class="skill">Git / Confluence / SOAP UI</div>
+            <div class="skill">AWS (EC2, S3, VPC)</div>
+          </div>
+        </section>
+
+        <section style="margin-top:12px">
+          <h2>Education</h2>
+          <div class="edu-item"><div><strong>B.Tech — Electrical Engineering</strong><div class="meta">Lovely Professional University</div></div><div class="meta">2015–2019</div></div>
+          <div class="edu-item"><div><strong>Class XII (Science)</strong><div class="meta">UPMSP, Uttar Pradesh</div></div><div class="meta">2015</div></div>
+          <div class="edu-item"><div><strong>Class X</strong><div class="meta">UPMSP, Uttar Pradesh</div></div><div class="meta">2013</div></div>
+        </section>
+
+        <section style="margin-top:12px">
+          <h2>Languages</h2>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div class="chip">Hindi — Native</div>
+            <div class="chip">English — Fluent</div>
+          </div>
+        </section>
+
+        <section style="margin-top:12px">
+          <h2>Contact</h2>
+          <div style="font-size:14px;color:var(--muted)">
+            <div>Email: tiwarirahul9898@gmail.com</div>
+            <div>Phone: +91-9646699554</div>
+            <div>LinkedIn: linkedin.com/in/rahul-tiwari-a9b706127</div>
+            <div>Location: Goregaon / Mumbai</div>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <footer style="text-align:center;margin-top:18px;color:var(--muted)">Generated resume website • Last updated Sep 2025</footer>
+  </div>
+</body>
+</html>
